@@ -65,7 +65,7 @@ You can add multiple traits to gray goo. As an example, you can craft the biolog
 # Adding A Trait
 Adding a trait to gray goo is simple. All you need to do is put the goo you want to modify in the top slot, and the trait you want to add to the bottom slot. **Note: you cannot add the same trait type twice.**
 
-You can also check the current traits of any goo.
+You can also check the current traits of any goo. See [this](https://github.com/Jaggwagg/gray-goo/wiki/Nanite-Traits) for more traits you can craft.
 
 <img alt="nanite_modifier_example" src="https://user-images.githubusercontent.com/33637354/197629252-bdcc7cce-e643-470d-b467-5ab12d16e780.png" width="40%" height="40%" />
 
