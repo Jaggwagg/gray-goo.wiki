@@ -8,7 +8,6 @@ This mod adds molecular components which can be crafted in a standard crafting t
 Requires 5 redstone and 4 iron ingots.
 <details>
 <summary>Recipe</summary>
-
 <img alt="molecular_logic_gate_crafting_recipe" src="https://user-images.githubusercontent.com/33637354/197622718-542f4426-b420-4de1-a8bf-4c9baef4940c.png" width="40%" height="40%" />
 </details>
 
