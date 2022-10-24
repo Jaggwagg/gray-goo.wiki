@@ -1,1 +1,0 @@
-Gray Goo is the titular block of the Gray Goo Mod.
