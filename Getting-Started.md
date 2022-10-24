@@ -45,4 +45,31 @@ The gray goo block itself is needed. It requires 4 redstone, 2 molecular replica
 
 </details>
 
-# Nanite Modifier
+# Nanite Modifier and Other Nanite Traits
+
+### Nanite Modifier
+This block allows you to add a trait to a gray goo block. It requires 5 iron ingots, 3 blocks of iron, and 1 redstone.
+
+<details>
+<summary>Recipe</summary>
+<img alt="nanite_modifier_crafting_recipe" src="https://user-images.githubusercontent.com/33637354/197627587-df5036d3-9d6c-42f1-a9f4-9688c9c58237.png" width="40%" height="40%" />
+</details>
+
+### Other Nanite Traits
+You can add multiple traits to gray goo. As an example, you can craft the biological nanite trait. This allows the gray goo block to spread to grass, leaves, dirt, and other biological blocks!
+
+<details>
+<summary>Recipe</summary>
+<img alt="biological_nanite_trait_crafting_recipe" src="https://user-images.githubusercontent.com/33637354/197627934-7dee563f-0676-43d6-87d0-31a5863722d8.png" width="40%" height="40%" />
+</details>
+
+# Adding A Trait
+Adding a trait to gray goo is simple. All you need to do is put the goo you want to modify in the top slot, and the trait you want to add to the bottom slot. **Note: you cannot add the same trait type twice.**
+
+You can also check the current traits of any goo.
+
+<img alt="nanite_modifier_example" src="https://user-images.githubusercontent.com/33637354/197629252-bdcc7cce-e643-470d-b467-5ab12d16e780.png" width="40%" height="40%" />
+
+Place your gray goo block and watch chaos unfold. If you are impatient, you can right click the block to force it to grow.
+
+Congratulations! You now have the ability to destroy the world! Oh boy...
