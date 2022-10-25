@@ -1,6 +1,8 @@
 # Welcome to the official Gray Goo Mod wiki!
 
-New to the mod? Check out [this](https://github.com/Jaggwagg/gray-goo/wiki/Getting-Started).
+This is a mod which adds destructive nanotechnology into Minecraft! [Gray goo](https://en.wikipedia.org/wiki/Gray_goo) is a hypothetical end-of-the-world scenario where nanotechnology self-replicates to the point where it consumes an entire city, planet, solar system, or even the universe! This mod is here to bring that scenario into Minecraft!
+
+### [Getting Started Guide](https://github.com/Jaggwagg/gray-goo/wiki/Getting-Started)
 
 # Solving Goo Troubles
 
